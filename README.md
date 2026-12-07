@@ -2,14 +2,13 @@
 
 **Kymani T. K. Armstrong-Williams, Edward Hirst, Blake Jackson, and Kyu-Hwan Lee**
 
-This repository supports the accompanying paper, which is being prepared for
-submission to arXiv. It contains the exact-arithmetic Python supplement and
+This repository supports the accompanying paper: 2610.36179. 
+It contains the exact-arithmetic Python supplement and
 the complete retained Lean source tree for researchers and referees who want
 to inspect the proofs or reproduce the computations.
 
 The manuscript PDF and LaTeX sources are not included in this repository.
-The arXiv identifier and a link to the submitted version will be added once
-available.
+The arXiv identifier is available below.
 
 **[Supplement documentation](supplement/README.md)** ·
 **[Appendix calculations](supplement/APPENDIX_CALCULATIONS.md)**
@@ -233,18 +232,17 @@ a claim that the audit completed it.
 
 ## Citation and attribution
 
-The arXiv identifier is pending. Until it is available, the following is a
-provisional manuscript citation. Once assigned, add the arXiv identifier and
-versioned paper URL; the repository URL below identifies the supporting code.
+If you find this work useful, please cite using the below:
 
 ```bibtex
-@misc{ArmstrongWilliamsEtAl2026RankFour,
-  author = {Armstrong-Williams, Kymani T. K. and Hirst, Edward
-            and Jackson, Blake and Lee, Kyu-Hwan},
-  title  = {Mutation-acyclicity in rank four is decidable but not semialgebraic},
-  year   = {2026},
-  note   = {Manuscript; arXiv submission forthcoming},
-  url    = {https://github.com/KTKAW/rank4-paper}
+@article{Armstrong-Williams:2026mgz,
+    author = "Armstrong-Williams, Kymani T. K. and Hirst, Edward and Jackson, Blake and Lee, Kyu-Hwan",
+    title = "{Mutation-acyclicity in rank four is decidable but not semialgebraic}",
+    eprint = "2610.36179",
+    archivePrefix = "arXiv",
+    primaryClass = "math.CO",
+    month = "10",
+    year = "2026"
 }
 ```
 
